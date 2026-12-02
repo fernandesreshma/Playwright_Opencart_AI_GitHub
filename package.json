@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "playwright_opencart_ai_v1-master_github",
   "version": "1.0.0",
   "description": "",
@@ -11,5 +12,9 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11"
+=======
+  "dependencies": {
+    "@playwright/test": "^1.65.1"
+>>>>>>> 0b60bdd2a8e891ce1a0b05d35cc9fcfbe0d29e27
   }
 }
