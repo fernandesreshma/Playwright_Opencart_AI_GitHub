@@ -1,8 +1,3 @@
-
-<<<<<<< HEAD
-# Playwright
-node_modules/
-=======
 # =============================================================================
 # .gitignore — Files and directories excluded from Git tracking
 # =============================================================================
@@ -14,14 +9,11 @@ node_modules/
 .env
 
 #  Playwright test artifacts 
->>>>>>> e0e258151a4d8c251fee618574db3194769b4c11
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
-<<<<<<< HEAD
-=======
 
 #  Reports 
 /reports/
@@ -40,4 +32,3 @@ node_modules/
 #  Others
 /prompts/
 /docs/
->>>>>>> e0e258151a4d8c251fee618574db3194769b4c11
