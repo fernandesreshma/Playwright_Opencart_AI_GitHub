@@ -1,8 +1,43 @@
 
+<<<<<<< HEAD
 # Playwright
 node_modules/
+=======
+# =============================================================================
+# .gitignore — Files and directories excluded from Git tracking
+# =============================================================================
+
+#  Dependencies 
+node_modules/
+
+# Environment & secrets 
+.env
+
+#  Playwright test artifacts 
+>>>>>>> e0e258151a4d8c251fee618574db3194769b4c11
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+<<<<<<< HEAD
+=======
+
+#  Reports 
+/reports/
+/allure-results/
+/allure-report/
+/custom-report/
+
+#  Tool / IDE config (local caches, not project files) 
+.claude/
+.commandcode/
+.playwright-cli/
+.playwright-mcp/
+.playwright/
+.vscode/
+
+#  Others
+/prompts/
+/docs/
+>>>>>>> e0e258151a4d8c251fee618574db3194769b4c11

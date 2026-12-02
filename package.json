@@ -1,13 +1,19 @@
 {
 <<<<<<< HEAD
+<<<<<<< HEAD
   "name": "playwright_opencart_ai_v1-master_github",
   "version": "1.0.0",
   "description": "",
+=======
+  "name": "playwright_opencart_ai",
+  "version": "1.0.0",
+>>>>>>> e0e258151a4d8c251fee618574db3194769b4c11
   "main": "index.js",
   "scripts": {},
   "keywords": [],
   "author": "",
   "license": "ISC",
+<<<<<<< HEAD
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
@@ -17,4 +23,33 @@
     "@playwright/test": "^1.65.1"
 >>>>>>> 0b60bdd2a8e891ce1a0b05d35cc9fcfbe0d29e27
   }
+=======
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@faker-js/faker": "^10.5.0",
+    "ajv": "^8.20.0",
+    "allure-playwright": "^3.10.2",
+    "csv-parse": "^7.0.2",
+    "dotenv": "^17.4.2",
+    "luxon": "^3.7.2",
+    "mysql2": "^3.23.3",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "test:api": "playwright test --grep @api",
+    "test:web": "playwright test --grep @web",
+    "test:master": "playwright test --grep @master",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:regression": "playwright test --grep @regression",
+    "test:e2e": "playwright test --grep @e2e",
+    "test:datadriven": "playwright test --grep @datadriven",
+    "test:master:headed": "playwright test --grep @sanity --headed",
+    "test:sanity:debug": "playwright test --grep @sanity --debug"
+}
+>>>>>>> e0e258151a4d8c251fee618574db3194769b4c11
 }
